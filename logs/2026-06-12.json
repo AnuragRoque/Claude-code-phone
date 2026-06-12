@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Building worklog CLI",
+    "started": "2026-06-12T11:09:48.009410",
+    "ended": "2026-06-12T11:09:50.163367",
+    "duration_seconds": 2
+  },
+  {
+    "task": "Writing README",
+    "started": "2026-06-12T11:09:50.232968",
+    "ended": "2026-06-12T11:09:51.306396",
+    "duration_seconds": 1
+  }
+]
